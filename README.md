@@ -1,53 +1,18 @@
 # Hi, I'm Tatiana 👋
 
-**Front-End Developer** based in Florida, US.
+**Front-End Developer** based in Florida, US. I build fast, accessible, production-ready websites and web apps for real clients, from first conversation to deployment.
 
-I build responsive, production-ready web applications — from design to deployment.
+💼 Client projects
+<table> <tr> <td width="45%" valign="top"> <a href="https://learnit.training"> <img src="LearnitTraining.png" alt="Learnit Training homepage" width="100%"> </a> </td> <td width="55%" valign="top"> <h3><a href="https://learnit.training">Learnit Training</a></h3> <p><b>Online tutoring platform</b> that connects students with expert tutors. Live in production, actively improving.</p> <p> ✅ User authentication<br> ✅ Booking system and calendar<br> ✅ Database design with PostgreSQL (Supabase) </p> <p> <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white" alt="Supabase"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL"> </p> <p><a href="https://learnit.training"><b>Visit site →</b></a></p> </td> </tr> <tr> <td width="45%" valign="top"> <a href="https://ascautomation.netlify.app"> <img src="ascautomation.com.png" alt="Alarm Service Company of Florida homepage" width="100%"> </a> </td> <td width="55%" valign="top"> <h3><a href="https://ascautomation.netlify.app">Alarm Service Company of Florida</a></h3> <p><b>Lead-generation site</b> for a licensed security & low-voltage contractor. Replaced an outdated, compromised WordPress site.</p> <p> ✅ Lighthouse 99–100 on mobile, WCAG 2.1 AA accessibility<br> ✅ CI/CD: GitHub Actions → Netlify CLI, preview deploy for every pull request<br> ✅ Lead form with spam protection and email notifications<br> ✅ Technical SEO: Schema.org LocalBusiness, sitemap, canonical URLs, Open Graph </p> <p> <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat&logo=astro&logoColor=white" alt="Astro"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat&logo=netlify&logoColor=white" alt="Netlify"> </p> <p><a href="https://ascautomation.netlify.app"><b>Visit site →</b></a></p> </td> </tr> <tr> <td width="45%" valign="top"> <a href="https://cari2ge.com"> <img src="cari2ge.png" alt="cari2ge homepage" width="100%"> </a> </td> <td width="55%" valign="top"> <h3><a href="https://cari2ge.com">cari2ge</a></h3> <p><b>Lead-generation site</b> for a study-abroad agency.</p> <p> ✅ Lighthouse 99–100 on mobile<br> ✅ Responsive layout built with Tailwind CSS<br> ✅ Lightweight, framework-free JavaScript </p> <p> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3"> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"> </p> <p><a href="https://cari2ge.com"><b>Visit site →</b></a></p> </td> </tr> </table>
+🛠 Tech stack
 
-Currently shipping [LearnIt](https://learnit.training) — an online tutoring platform
-that connects students with expert tutors. Built with Next.js, React, TypeScript, and
-Supabase, featuring auth, booking system, and calendar. Live in production.
+Frontend<br> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white" alt="HTML5"> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white" alt="CSS3"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React"> <img src="https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white" alt="Next.js"> <img src="https://img.shields.io/badge/Astro-BC52EE?style=flat&logo=astro&logoColor=white" alt="Astro"> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
 
-Also shipped [cari2ge.com](https://cari2ge.com) — a lead-generation site for a
-study-abroad agency that scores 99–100 on Lighthouse.
+Backend & database<br> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat&logo=supabase&logoColor=white" alt="Supabase"> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL">
 
-Recently took a production site's mobile Lighthouse score from 74 to 99 —
-performance is not an afterthought for me.
+Tools & deployment<br> <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white" alt="GitHub"> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white" alt="GitHub Actions"> <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat&logo=netlify&logoColor=white" alt="Netlify">
 
----
-
-## 🛠 Tech Stack
-
-![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat&logo=supabase&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38BDF8?style=flat&logo=tailwindcss&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![SASS](https://img.shields.io/badge/SASS-CC3333?style=flat&logo=sass&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
----
-
-## 📊 GitHub Stats
-
-![Tatiana's GitHub Stats](https://github-readme-stats.vercel.app/api?username=TatianaAnder&show_icons=true&theme=default&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TatianaAnder&layout=compact&hide_border=true&count_private=true)
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description | Tech | Live |
-|---|---|---|---|
-| [LearnIt](https://learnit.training) | Online tutoring platform — auth, booking system, calendar | Next.js · React · TypeScript · Supabase | [learnit.training](https://learnit.training) |
-| [Cari2Ge](https://cari2ge.com) | Lead-generation site for a study-abroad agency — Lighthouse 99–100 | HTML · CSS · JS | [cari2ge.com](https://cari2ge.com) |
-| [Pricing Calculator](https://github.com/TatianaAnder/pricing) | Freelance project — built an interactive pricing calculator feature for a live telecom website | HTML · CSS · JS | [Live](https://tel2.co.uk/index.html#pricing) |
-
----
+Also: Responsive design · Accessibility (WCAG 2.1 AA) · Technical SEO · Web performance · CI/CD · DNS basics · Client communication
 
 ## 📬 Let's Connect
 
